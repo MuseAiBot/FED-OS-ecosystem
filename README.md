@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # FED-OS Monorepo
 
 A unified, independently buildable home for the FED-OS ecosystem: browser-native tools, URL-to-app packaging, publishing utilities, and shared launch documentation.
