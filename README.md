@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FED-OS-ecosystem&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FED-OS-ecosystem banner" />
 # FED-OS-ecosystem
 > FED-OS monorepo - a unified, independently buildable home for the FED-OS ecosystem: browser-native tools, URL-to-app packaging, and publishing utilities.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -15,6 +14,14 @@
 # FED-OS Monorepo
 
 A unified, independently buildable home for the FED-OS ecosystem: browser-native tools, URL-to-app packaging, publishing utilities, and shared launch documentation.
+
+## Diagrams
+
+![One monorepo, nine workspaces](images/workspace-map.png)
+
+![Monorepo conventions — what every package owns](images/monorepo-conventions.png)
+
+![Quick start — three commands to a running site](images/quick-start.png)
 
 ## What is in this repository?
 
