@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use FED-OS-ecosystem, please cite it as below."
+type: software
+title: FED-OS-ecosystem
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED-OS monorepo - a unified, independently buildable home for the FED-OS ecosystem: browser-native tools, URL-to-app packaging, and publishing utilities."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/FED-OS-ecosystem"
+url: "https://museaibot.github.io/FED-OS-ecosystem/"
+license: MIT
+keywords:
+  - ecosystem
+  - monorepo
+  - muse-ai
+  - fed-os
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents

@@ -1,5 +1,7 @@
 <div align="center">
 # FED-OS-ecosystem
+
+![FED-OS-ecosystem](assets/hero.svg)
 > FED-OS monorepo - a unified, independently buildable home for the FED-OS ecosystem: browser-native tools, URL-to-app packaging, and publishing utilities.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
